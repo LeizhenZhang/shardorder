@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "shardorder"
+dynamic = ["version"]
+description = "Check local pandas loaders for unintended file-order dependence"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Leizhen Zhang"}]
+dependencies = ["pandas>=2,<4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "build", "twine", "ruff"]
+
+[tool.hatch.version]
+path = "src/shardorder/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/shardorder"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
