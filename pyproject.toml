@@ -32,3 +32,5 @@ line-length = 100
 [project.urls]
 Source = "https://github.com/LeizhenZhang/shardorder"
 Issues = "https://github.com/LeizhenZhang/shardorder/issues"
+Documentation = "https://leizhenzhang.github.io/shardorder/"
+Changelog = "https://github.com/LeizhenZhang/shardorder/blob/main/CHANGELOG.md"
