@@ -17,4 +17,4 @@ Small file sets enumerate up to the requested number of unique permutations; lar
 
 The included tests use three simulated `.parquet` shard names and real DataFrames. They cover reordered rows, missing columns, types, units, nulls, exceptions, duplicates, nondeterminism and call bounds. They do not claim an actual Parquet-engine integration. `examples/shards.py` is fully offline.
 
-Local development release. License selection is pending maintainer review.
+Local development release. Licensed under the MIT License. See [LICENSE](LICENSE).
